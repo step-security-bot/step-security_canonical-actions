@@ -14,7 +14,7 @@ async function validateSubscription() {
     repoPrivate = eventData?.repository?.private
   }
 
-  const upstream = 'canonical/canonical-actions/s3-upload';
+  const upstream = 'canonical/actions';
   const action = process.env.GITHUB_ACTION_REPOSITORY;
   const docsUrl = 'https://docs.stepsecurity.io/actions/stepsecurity-maintained-actions';
 
